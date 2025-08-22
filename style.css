@@ -1,0 +1,104 @@
+/* === Chat Container Background === */
+.bp-widget-web {
+  border-radius: 16px !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15) !important;
+  background: linear-gradient(135deg, #fffbea, #ffffff) !important;
+  font-family: 'AR One Sans', sans-serif !important;
+  padding: 10px !important;
+}
+
+/* === Header / Title === */
+.bp-header {
+  background: linear-gradient(135deg, #ffcc00, #ffdb4d) !important;
+  color: #1a1a1a !important;
+  font-weight: 600 !important;
+  font-size: 18px !important;
+  padding: 12px !important;
+  border-radius: 16px 16px 0 0 !important;
+  text-align: center;
+  letter-spacing: 0.5px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1) !important;
+}
+
+/* === Messages === */
+.bp-message {
+  font-size: 15px !important;
+  line-height: 1.4 !important;
+  color: #333 !important;
+}
+
+.bp-message.bot {
+  background: #f8f9fa !important;
+  border: 1px solid #eee !important;
+  border-radius: 12px !important;
+  padding: 10px 14px !important;
+  margin: 6px 0 !important;
+}
+
+.bp-message.user {
+  background: #ffcc00 !important;
+  color: #1a1a1a !important;
+  border-radius: 12px !important;
+  padding: 10px 14px !important;
+  margin: 6px 0 !important;
+  font-weight: 500 !important;
+}
+
+/* === Input Box === */
+.bp-input {
+  border: 1px solid #ddd !important;
+  border-radius: 12px !important;
+  padding: 10px 14px !important;
+  font-size: 14px !important;
+  background: #fafafa !important;
+  transition: all 0.3s ease;
+}
+
+.bp-input:focus {
+  border-color: #ffcc00 !important;
+  background: #fff !important;
+  outline: none !important;
+  box-shadow: 0 0 6px rgba(255, 204, 0, 0.6) !important;
+}
+
+/* === Send Button === */
+.bp-send {
+  background: #ffcc00 !important;
+  color: #1a1a1a !important;
+  border-radius: 50% !important;
+  width: 42px !important;
+  height: 42px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  transition: background 0.3s ease;
+}
+
+.bp-send:hover {
+  background: #ffdb4d !important;
+}
+
+/* === Scrollbar === */
+.bp-widget-web ::-webkit-scrollbar {
+  width: 8px;
+}
+
+.bp-widget-web ::-webkit-scrollbar-thumb {
+  background: #ffcc00;
+  border-radius: 8px;
+}
+
+.bp-widget-web ::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+/* === Floating Chat Icon === */
+.bp-float-button {
+  background: #ffcc00 !important;
+  border-radius: 50% !important;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2) !important;
+}
+
+.bp-float-button svg {
+  fill: #1a1a1a !important;
+}
